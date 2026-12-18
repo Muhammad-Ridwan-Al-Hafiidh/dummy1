@@ -1,20 +1,20 @@
 
   
 
-# LaraMint ( LMS + GAMIFICATION )
+# AdaptEdu ( LMS + GAMIFICATION )
 
 ## _Learning every thing with fun and game_
 
   
-**What is Laramint?**
+**What is AdaptEdu?**
 We are active as an open source platform and provide a perfect place for everyone who is interested in education. Our main purpose is to combine gamification with learning to make it a unique experience for learners all over the world. Also, we prepare a valuable field for onboarding and its related features which is a great opportunity for companies to take part.
 
 ## NB: our platform is under the development process and will be completed ASAP.*
 
 
-website: [Laramint.com](https://laramint.com)
+website: [AdaptEdu.com](https://AdaptEdu.com)
 #
-Demo   : [demo.Laramint.com](http://192.99.245.100:8000/)
+Demo   : [demo.AdaptEdu.com](http://192.99.245.100:8000/)
 
   
 # Getting started
@@ -26,11 +26,11 @@ Please check the official laravel installation guide for server requirements bef
 
 Clone the repository
 
-    git clone git@github.com:arashactive/laramint.git
+    git clone git@github.com:arashactive/AdaptEdu.git
 
 Switch to the repo folder
 
-    cd laramint
+    cd AdaptEdu
 
 Install all the dependencies using composer
 
@@ -68,7 +68,7 @@ Gamification is considered another feature which makes learning fun and pleasura
 
 **How can users get started with the project?**
 
-Our project is based on Laravel framework that partly supports Livewire framework and uses MYSQL Database Service. Since we are developing our platform and it takes time for us to be completed, it is available for you to access our website Laramint.com to get the latest updates and features.
+Our project is based on Laravel framework that partly supports Livewire framework and uses MYSQL Database Service. Since we are developing our platform and it takes time for us to be completed, it is available for you to access our website AdaptEdu.com to get the latest updates and features.
 
   
 
